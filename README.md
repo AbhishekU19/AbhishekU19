@@ -91,9 +91,7 @@ I'm a **Software Development Engineer** with **3 years** of hands-on experience 
 ## 📫 How to Reach Me
 
 - **Email**: [abhishek.ugalmugale.dev@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=abhishek.ugalmugale.dev@gmail.com)
-
 - **LinkedIn**: [Abhishek Ugalmugale](https://www.linkedin.com/in/abhishekugalmugale)
-- **GitHub**: [@AbhishekU19](https://github.com/AbhishekU19)
 - **Discord**: Available for technical discussions and collaborations
 
 ---
